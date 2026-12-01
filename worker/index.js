@@ -53,7 +53,7 @@ export default {
     if (url.pathname === "/api/login" && request.method === "POST") {
       let body;
       try { body = await request.json(); } catch { return json({ error: "invalid_json" }, 400); }
-      if (body.username !== env.APP_LOGIN || body.password !== env.APP_PASSWORD) return json({ error: "invalid_credentials" }, 401);
+      if (String(body.username || "").trim() !== String(env.APP_LOGIN || "").trim() || String(body.password || "").trim() !== String(env.APP_PASSWORD || "").trim()) return json({ error: "invalid_credentials" }, 401);
       const token = crypto.randomUUID() + "-" + crypto.randomUUID();
       const expiresAt = Math.floor(Date.now() / 1000) + SESSION_SECONDS;
       await env.DB.prepare("INSERT INTO sessions (token_hash, expires_at) VALUES (?, ?)")
