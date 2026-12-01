@@ -3,7 +3,7 @@ set -euo pipefail
 
 project_root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 dist_root="$project_root/dist"
-mkdir -p "$dist_root/server" "$dist_root/.openai" "$dist_root/migrations"
+mkdir -p "$dist_root/server" "$dist_root/.openai/drizzle"
 node --input-type=module -e '
   import { readFileSync, writeFileSync } from "node:fs";
   const root = process.argv[1];
@@ -17,5 +17,5 @@ node --input-type=module -e '
   writeFileSync(`${root}/dist/server/index.js`, worker);
 ' "$project_root"
 cp "$project_root/.openai/hosting.json" "$dist_root/.openai/hosting.json"
-cp "$project_root"/migrations/*.sql "$dist_root/migrations/"
+cp "$project_root"/drizzle/*.sql "$dist_root/.openai/drizzle/"
 echo "Built $dist_root"
