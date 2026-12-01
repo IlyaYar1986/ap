@@ -138,7 +138,7 @@
   document.getElementById("loginForm").addEventListener("submit",async function(e){
     e.preventDefault();var button=this.querySelector("button[type=submit]"),error=document.getElementById("loginError");
     button.disabled=true;button.textContent="Проверка…";error.textContent="";
-    try{var r=await fetch("/api/login",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({username:document.getElementById("loginName").value.trim(),password:document.getElementById("loginPassword").value})});if(!r.ok)throw new Error("Неверный логин или пароль.");unlock();await loadState()}
+    try{var r=await fetch("/api/login",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({username:document.getElementById("loginName").value.trim(),password:document.getElementById("loginPassword").value.trim()})});if(!r.ok)throw new Error("Неверный логин или пароль.");unlock();await loadState()}
     catch(err){error.textContent=err.message||"Не удалось выполнить вход."}
     button.disabled=false;button.textContent="Войти";
   });
@@ -251,14 +251,14 @@
   var cur=TEAMS[0].id, activeTab="scores";
 
   /* --- серверное автосохранение --- */
-  var saveTimer=null;
+  var saveTimers={};
   function setSave(msg,ok){var el=document.getElementById("saveState");el.textContent=msg;el.className="s1"+(ok?" ok":"")}
   function setFile(msg){document.getElementById("fileState").textContent=msg}
   function save(){
-    clearTimeout(saveTimer);setSave("Сохранение…",false);
-    saveTimer=setTimeout(async function(){try{var r=await fetch("/api/team/"+encodeURIComponent(cur),{method:"PUT",headers:{"content-type":"application/json"},body:JSON.stringify(data.teams[cur])});if(!r.ok)throw new Error("HTTP "+r.status);setSave("Сохранено в общей базе · "+new Date().toLocaleTimeString("ru-RU"),true)}catch(e){setSave("Ошибка сохранения · проверьте соединение",false)}},250);
+    var id=cur,payload=JSON.stringify(data.teams[id]);clearTimeout(saveTimers[id]);setSave("Сохранение…",false);
+    saveTimers[id]=setTimeout(async function(){try{var r=await fetch("/api/team/"+encodeURIComponent(id),{method:"PUT",headers:{"content-type":"application/json"},body:payload});if(!r.ok)throw new Error("HTTP "+r.status);setSave("Сохранено в общей базе · "+new Date().toLocaleTimeString("ru-RU"),true)}catch(e){setSave("Ошибка сохранения · проверьте соединение",false)}},250);
   }
-  async function saveAll(){clearTimeout(saveTimer);try{var r=await fetch("/api/state",{method:"PUT",headers:{"content-type":"application/json"},body:JSON.stringify(data)});if(!r.ok)throw new Error("HTTP "+r.status);setSave("Данные синхронизированы · "+new Date().toLocaleTimeString("ru-RU"),true)}catch(e){setSave("Ошибка синхронизации · проверьте соединение",false)}}
+  async function saveAll(){Object.keys(saveTimers).forEach(function(id){clearTimeout(saveTimers[id])});saveTimers={};try{var r=await fetch("/api/state",{method:"PUT",headers:{"content-type":"application/json"},body:JSON.stringify(data)});if(!r.ok)throw new Error("HTTP "+r.status);setSave("Данные синхронизированы · "+new Date().toLocaleTimeString("ru-RU"),true)}catch(e){setSave("Ошибка синхронизации · проверьте соединение",false)}}
 
   /* --- расчёты --- */
   function getScores(id){return data.teams[id].scores}
