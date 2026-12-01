@@ -1,0 +1,400 @@
+{
+  "migrated_from": "Cloudflare D1",
+  "exported_at": "2026-12-01T15:04:04.020Z",
+  "teams": {
+    "t1": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t10": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t11": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t12": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t13": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t14": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t15": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t16": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t17": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t18": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t19": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t2": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t20": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t21": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t22": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t24": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t25": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t26": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t27": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t28": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t29": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t3": {
+      "scores": {
+        "b1_0": "1",
+        "b1_1": "2",
+        "b1_2": "1",
+        "b1_3": "1"
+      },
+      "notes": {},
+      "teamComment": ""
+    },
+    "t30": {
+      "scores": {
+        "b2_2": "1",
+        "b2_3": "2"
+      },
+      "notes": {},
+      "teamComment": ""
+    },
+    "t31": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t32": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t33": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t34": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t35": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t36": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t37": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t38": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t39": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t4": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t40": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t41": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t42": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t43": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t44": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t45": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t46": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t47": {
+      "scores": {
+        "b2_2": "2",
+        "b2_3": "2"
+      },
+      "notes": {
+        "b2_2": "да все работает",
+        "b2_3": "все как задумывалось"
+      },
+      "teamComment": ""
+    },
+    "t472": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t48": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t49": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t5": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t50": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t52": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t53": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t54": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t55": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t56": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t57": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t59": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t6": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t60": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t62": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t64": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t65": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t66": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t67": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t68": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t69": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t7": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t71": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t72": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t73": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t74": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t75": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t76": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t77": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t78": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t79": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t8": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t80": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t81": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    },
+    "t9": {
+      "scores": {},
+      "notes": {},
+      "teamComment": ""
+    }
+  }
+}
